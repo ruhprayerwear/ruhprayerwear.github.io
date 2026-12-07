@@ -25,3 +25,6 @@ nav a{margin-inline-start:0;font-size:15px;white-space:nowrap;display:inline-blo
 
 /* keep a price and its currency on the same line */
 .nw{white-space:nowrap}
+
+/* split the hero line evenly instead of leaving the price alone on its own line */
+.hero p{text-wrap:balance}
